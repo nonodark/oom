@@ -127,6 +127,8 @@ new_mm_keys = {        # dynamic?, decoder, addr, page, offset,length, BO, BL
     'RX_POWER_LOW_ALARM':  (0, 'get_power_dbm', 0xA0, 2, 194, 2),
     'RX_POWER_HIGH_WARN':  (0, 'get_power_dbm', 0xA0, 2, 196, 2),
     'RX_POWER_LOW_WARN':   (0, 'get_power_dbm', 0xA0, 2, 198, 2),
+
+    'TX_DISABLE':       (1, 'get_bits', 0xA0, 0x10, 130, 1, 7, 8),
     }
 
 
